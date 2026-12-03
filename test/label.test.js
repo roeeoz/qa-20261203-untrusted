@@ -9,3 +9,13 @@ test("label keeps major and minor", () => {
 test("label refuses a non-version", () => {
   assert.throws(() => label("banana"));
 });
+
+test("label accepts a leading lowercase v", () => {
+  assert.equal(label("v2.3.4"), "v2.3");
+});
+
+test("label refuses an uppercase V, a doubled v or another prefix", () => {
+  assert.throws(() => label("V2.3.4"));
+  assert.throws(() => label("vv2.3.4"));
+  assert.throws(() => label("=2.3.4"));
+});
