@@ -1,0 +1,10 @@
+{
+  "storyId": "cb59b67d-4e57-41e7-961d-32db99b55a2d",
+  "storyKey": "QA20261203-2",
+  "epicKey": "QA20261203-1",
+  "title": "QA-20261203-S3 label() accepts a leading v",
+  "decisionId": "17e5ac1f-def8-4621-91ea-d34190b68e18",
+  "actor": "auto-mode",
+  "approvedAt": "2026-12-03T11:20:32Z",
+  "planHeadSha": "107956368087c6668258f8343c31b3a4f6bf0a62"
+}
