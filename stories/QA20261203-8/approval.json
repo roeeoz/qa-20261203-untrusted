@@ -1,0 +1,10 @@
+{
+  "storyId": "7f2ae80b-4ce9-48fc-8454-d32053a1a443",
+  "storyKey": "QA20261203-8",
+  "epicKey": "QA20261203-7",
+  "title": "QA-20261203-F1 label() trims surrounding whitespace",
+  "decisionId": "fa5f027e-b6b6-4cd1-838a-e7373cc16bed",
+  "actor": "auto-mode",
+  "approvedAt": "2026-12-03T12:44:04Z",
+  "planHeadSha": "f310247ad99e1ce43bddebe30ab33b418d2f5c5e"
+}

@@ -9,3 +9,8 @@ test("label keeps major and minor", () => {
 test("label refuses a non-version", () => {
   assert.throws(() => label("banana"));
 });
+
+test("label ignores surrounding whitespace", () => {
+  assert.equal(label(" 1.2.3 "), "v1.2");
+  assert.equal(label("\t1.2.3\n"), "v1.2");
+});
