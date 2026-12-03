@@ -1,0 +1,9 @@
+{
+  "name": "qa-untrusted",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QA sandbox: a tiny version-label library",
+  "scripts": { "test": "node --test \"test/**/*.test.js\"" },
+  "dependencies": { "semver": "^7.6.3" }
+}
