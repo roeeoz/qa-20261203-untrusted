@@ -6,3 +6,10 @@ export function label(version) {
   if (!parsed) throw new Error(`not a semantic version: ${version}`);
   return `v${parsed.major}.${parsed.minor}`;
 }
+
+// labelMajor returns "v<major>" for a valid semantic version, and throws on anything else.
+export function labelMajor(version) {
+  const parsed = semver.parse(version);
+  if (!parsed) throw new Error(`not a semantic version: ${version}`);
+  return `v${parsed.major}`;
+}
